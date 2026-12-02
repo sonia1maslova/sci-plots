@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>sci-plots · Figure gallery</title>
+<style>
+:root{font-family:Arial,Helvetica,sans-serif;color:#101415;background:white;--rose:#D6437E;--cyan:#45AECF;--line:#dce1e2;--soft:#f2f5f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}.wrap{width:min(1440px,94%);margin:auto}a{color:inherit;text-underline-offset:.27em}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #007e9a;outline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 0;border-bottom:2px solid #15191a}header strong{font-size:18px}nav,.filters{display:flex;gap:18px;align-items:center;flex-wrap:wrap}nav a{font-size:14px;text-decoration:none}nav a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:2fr 1fr;align-items:end;gap:24px;padding:48px 0 38px}.intro h1{font-size:clamp(44px,6.2vw,88px);margin:0;letter-spacing:-.065em;line-height:.96}.intro p{margin:0 0 2px;font-size:18px;line-height:1.4;max-width:32em}h2{font-size:clamp(28px,3vw,45px);line-height:1.07;letter-spacing:-.045em;margin:0 0 20px}
+section{padding:32px 0 38px;scroll-margin-top:12px}#figures{padding-top:10px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}.filters{gap:4px}.filters button,.copy,.zoom-toggle{background:white;border:1px solid #b6c1c3;border-radius:2px;padding:7px 11px;color:#101415}.filters button[aria-pressed=true]{background:#101415;color:white;border-color:#101415}.filters button:hover,.copy:hover{border-color:#101415}.search{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:bold}.search input{width:170px;padding:7px;border:1px solid #889698}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 18px}.figure{margin:0;border-top:3px solid #222}.image-button{padding:0;width:100%;border:0;background:white;display:block;cursor:zoom-in}.figure img{width:100%;height:clamp(180px,19vw,290px);object-fit:contain;display:block;margin:10px 0 12px}.figure figcaption{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid var(--line)}h3{font-size:19px;line-height:1.15;letter-spacing:-.023em;margin:0}.details{font-size:13px;color:#425053;margin:5px 0 0}.copy,.zoom-toggle{flex-shrink:0;font-size:13px;font-weight:bold}.band{background:var(--soft);padding:clamp(16px,3vw,40px)}.band p{max-width:66ch;line-height:1.5}.compare-img{display:block;width:100%}.actionrow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.palettegrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px}.palette{min-width:0}.palette h3{font-size:17px;overflow-wrap:anywhere}.palette img{width:100%;display:block;margin:10px 0}.swatches{display:flex;flex-wrap:wrap;gap:5px}.swatch{display:inline-flex;align-items:center;gap:4px}.dot{width:12px;height:12px;border:1px solid #394446;display:inline-block}.swatches button{padding:3px 4px;font-size:11px;background:white;border:1px solid var(--line)}.palette input[type=range]{width:100%;accent-color:#1c6e83}.quick{background:#152124;color:white;padding:26px}.quick pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}.quick h2{color:white}.rule{height:4px;display:flex}.rule i{height:100%;width:50%;background:var(--rose)}.rule i+i{background:var(--cyan)}
+dialog{width:96vw;height:94vh;max-width:none;max-height:none;border:0;padding:12px;background:white}dialog::backdrop{background:#142025cf}.dialog-bar{display:flex;align-items:center;gap:10px;margin:0 0 10px}.dialog-bar strong{margin-right:auto}.viewer{height:calc(100% - 47px);overflow:auto;background:var(--soft);text-align:center}.viewer img{width:100%;height:100%;object-fit:contain}.viewer.native img{width:auto;height:auto;max-width:none;display:block;margin:auto}footer{padding:16px 0 26px;font-size:13px}.status{min-height:1em;color:#425053}.empty{padding:15px 0}#feedback{position:fixed;bottom:15px;right:15px;background:#132d32;color:white;padding:10px;z-index:10}#feedback:empty{display:none}
+@media(max-width:920px){.grid,.palettegrid{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:3fr 2fr}.figure img{height:235px}nav{gap:10px}}@media(max-width:620px){header{display:block}nav{margin-top:12px}.wrap{width:92%}.intro{display:block;padding:28px 0}.intro p{margin-top:14px}.grid,.palettegrid{grid-template-columns:1fr}.figure img{height:240px}.toolbar{align-items:flex-start}.filters{gap:5px}.filters button{font-size:13px}.search input{width:min(70vw,240px)}section{padding:25px 0}.band{padding:13px}.dialog-bar strong{font-size:13px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body><div class="wrap"><header><strong>sci-plots / v1.0</strong><nav aria-label="Sections"><a href="#figures">Figures</a><a href="#comparison">Try-On Comparison</a><a href="#palettes">Color Palettes</a><a href="#quickstart">Quickstart</a><a href="https://github.com/sonia1maslova/sci-plots" target="_blank" rel="noopener">GitHub</a></nav></header>
+<main><div class="intro"><h1>Figure gallery</h1><p>Six families of scientific figures (R-first baseline, language-open). Open a full-resolution figure or copy its recipe to use with your data.</p></div><div class="rule" aria-hidden="true"><i></i><i></i></div>
+<section id="figures"><h2>Figures</h2><div class="toolbar"><div class="filters" aria-label="Filter by family"></div><label class="search">Search<input type="search" id="search" placeholder="Name or variant"></label></div><p class="status" role="status" id="count"></p><div class="grid" id="cards"></div></section>
+<section id="comparison" class="band"><div class="actionrow"><h2>Try-On Comparison</h2><span id="comparison-copy"></span></div><p>The same 16 regions, group assignments, correlations and p-values appear in all four panels. Open the image at native resolution to examine individual cells.</p><div id="comparison-image"></div></section>
+<section id="palettes"><h2>Color Palettes</h2><p>Copy a palette call, a HEX code or its RGB triplet. Use the slider to sample the original colormap.</p><div class="palettegrid" id="swatches"></div></section>
+<section id="quickstart" class="quick"><div class="actionrow"><h2>Quickstart</h2><span id="quick-copy"></span></div><pre><code id="quick">source("r_plotting_kit.R")
+data &lt;- load_demo_data("scatter")
+plot &lt;- render_recipe("scatter", data = data)
+save_pub_plot(plot, "figures/correlation", width_mm = 85, height_mm = 75)</code></pre></section>
+</main><footer>sci-plots · v1.0</footer></div>
+<dialog id="lightbox" aria-labelledby="light-title"><div class="dialog-bar"><strong id="light-title"></strong><button class="zoom-toggle" id="zoom">Actual pixels</button><button class="copy" id="close">Close</button></div><div class="viewer"><img id="full" alt=""></div></dialog>
+<div id="feedback" role="status"></div>
+<!-- MANIFEST -->
+<script>
+"use strict";
+const manifest=JSON.parse(document.querySelector("#manifest").textContent);
+const names={heatmap:"Heatmap",scatter:"Scatter",distribution:"Distribution",forest:"Forest",circular:"Circular",mediation_and_layout:"Mediation & Layout"};
+const $=s=>document.querySelector(s);
+function el(tag,text,cls){const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(cls)node.className=cls;return node}
+let timer;
+function feedback(s){$("#feedback").textContent=s;clearTimeout(timer);timer=setTimeout(()=>$("#feedback").textContent="",1800)}
+function copyButton(label,value){const b=el("button",label,"copy");b.type="button";b.title=value;b.onclick=async()=>{
+try{if(!navigator.clipboard)throw Error();await navigator.clipboard.writeText(value);feedback("Copied")}catch{
+const t=el("textarea");t.value=value;t.style.cssText="position:fixed;top:0;left:0";document.body.append(t);t.select();
+const ok=document.execCommand("copy");t.remove();b.focus();feedback(ok?"Copied":"Clipboard unavailable");}};return b}
+const dialog=$("#lightbox"),viewer=$(".viewer");
+function openFigure(src,title){$("#full").src=src;$("#full").alt=title;$("#light-title").textContent=title;viewer.classList.remove("native");$("#zoom").textContent="Actual pixels";dialog.showModal()}
+$("#zoom").onclick=()=>{$("#zoom").textContent=viewer.classList.toggle("native")?"Fit image":"Actual pixels"};
+$("#close").onclick=()=>dialog.close();dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+function imageButton(src,title,cls){const b=el("button",undefined,"image-button");b.type="button";b.setAttribute("aria-label","Enlarge "+title);const img=el("img",undefined,cls);img.src=src;img.alt=title;img.loading="lazy";b.append(img);b.onclick=()=>openFigure(src,title);return b}
+let family="all";
+for(const [key,name] of Object.entries({all:"All",...names})){const b=el("button",name);b.dataset.family=key;b.onclick=()=>{family=key;render()};$(".filters").append(b)}
+function render(){const query=$("#search").value.trim().toLowerCase();for(const b of $(".filters").children)b.setAttribute("aria-pressed",b.dataset.family===family);
+const hit=manifest.figures.filter(f=>(family==="all"||f.family===family)&&[f.family,names[f.family],f.variant,f.title].join(" ").toLowerCase().includes(query));
+$("#count").textContent=hit.length+" of "+manifest.figures.length+" figures";$("#cards").replaceChildren();
+for(const f of hit){const fig=el("figure",undefined,"figure"),cap=el("figcaption"),info=el("div");info.append(el("h3",f.title),el("p",names[f.family]+" · "+f.width_mm+" × "+f.height_mm+" mm"+(f.default?" · Default":""),"details"));
+cap.append(info,copyButton("Copy R",f.call));fig.append(imageButton(f.image,f.title),cap);$("#cards").append(fig)}
+if(!hit.length)$("#cards").append(el("p","No matching figures. Clear the search or choose another family.","empty"))}
+$("#search").oninput=render;render();
+const cmp=manifest.comparisons[0];$("#comparison-copy").append(copyButton("Copy R",cmp.call));$("#comparison-image").append(imageButton(cmp.image,"Four heatmap variants on the same data","compare-img"));
+function swatch(hex){const s=el("span",undefined,"swatch"),d=el("i",undefined,"dot");d.style.backgroundColor=hex;const rgb=hex.slice(1).match(/../g).map(x=>parseInt(x,16)).join(" ");s.append(d,copyButton(hex,hex),copyButton(rgb,rgb));return s}
+for(const [entry,continuous] of [...manifest.palettes.map(p=>[p,false]),...manifest.colormaps.map(p=>[p,true])]){const card=el("article",undefined,"palette"),row=el("div",undefined,"actionrow");row.append(el("h3",entry.key),copyButton("Copy R",entry.call));
+const img=el("img");img.src=entry.image;img.alt=entry.key+" color preview";img.loading="lazy";const values=el("div",undefined,"swatches");card.append(row,img);
+if(continuous){const input=el("input");input.type="range";input.min=0;input.max=entry.hex.length-1;input.value=Math.floor(entry.hex.length/2);input.setAttribute("aria-label","Colormap sample");input.oninput=()=>values.replaceChildren(swatch(entry.hex[Number(input.value)]));input.oninput();card.append(input)}else for(const h of entry.hex)values.append(swatch(h));
+card.append(values);$("#swatches").append(card)}
+$("#quick-copy").append(copyButton("Copy R",$("#quick").textContent));
+</script></body></html>

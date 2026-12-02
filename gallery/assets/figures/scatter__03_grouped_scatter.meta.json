@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-02T04:10:31Z",
+  "r_version": "4.4.3",
+  "device": "png(cairo)",
+  "font_family": "Arial",
+  "width_mm": 120,
+  "height_mm": 98,
+  "dpi": 300,
+  "pixel_width": 1417,
+  "pixel_height": 1157,
+  "formats": ["png"],
+  "palette_ref": "2_colors/04_rose_cyan",
+  "recipe_meta": {
+    "family": "scatter",
+    "variant": "03_grouped_scatter",
+    "title": "Structural and functional connectivity",
+    "width_mm": 120,
+    "height_mm": 98,
+    "palette_ref": "2_colors/04_rose_cyan",
+    "default": false
+  },
+  "files": ["scatter__03_grouped_scatter.png"]
+}

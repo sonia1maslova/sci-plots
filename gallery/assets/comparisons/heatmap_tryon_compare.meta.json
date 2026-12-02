@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-02T04:10:41Z",
+  "r_version": "4.4.3",
+  "device": "png(cairo)",
+  "font_family": "Arial",
+  "width_mm": 500,
+  "height_mm": 119,
+  "dpi": 300,
+  "pixel_width": 5906,
+  "pixel_height": 1406,
+  "formats": ["png"],
+  "palette_ref": ["MPL_PiYG", "RColorBrewer sequential"],
+  "recipe_meta": {
+    "family": "heatmap",
+    "variants": ["01_block_diagonal", "02_circular_sectors", "03_split_triangle", "04_bubble_matrix"],
+    "shared_input": true,
+    "width_mm": 500,
+    "height_mm": 119,
+    "palette_ref": ["MPL_PiYG", "RColorBrewer sequential"]
+  },
+  "files": ["heatmap_tryon_compare.png"]
+}

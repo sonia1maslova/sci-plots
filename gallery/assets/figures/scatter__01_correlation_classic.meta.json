@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-02T04:10:29Z",
+  "r_version": "4.4.3",
+  "device": "png(cairo)",
+  "font_family": "Arial",
+  "width_mm": 85,
+  "height_mm": 75,
+  "dpi": 300,
+  "pixel_width": 1004,
+  "pixel_height": 886,
+  "formats": ["png"],
+  "palette_ref": "2_colors/04_rose_cyan",
+  "recipe_meta": {
+    "family": "scatter",
+    "variant": "01_correlation_classic",
+    "title": "Correlation with 95% confidence band",
+    "width_mm": 85,
+    "height_mm": 75,
+    "palette_ref": "2_colors/04_rose_cyan",
+    "default": true
+  },
+  "files": ["scatter__01_correlation_classic.png"]
+}

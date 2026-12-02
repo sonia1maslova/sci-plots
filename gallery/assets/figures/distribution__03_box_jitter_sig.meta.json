@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-02T04:10:32Z",
+  "r_version": "4.4.3",
+  "device": "png(cairo)",
+  "font_family": "Arial",
+  "width_mm": 120,
+  "height_mm": 95,
+  "dpi": 300,
+  "pixel_width": 1417,
+  "pixel_height": 1122,
+  "formats": ["png"],
+  "palette_ref": "6_colors/01_behavior_domains",
+  "recipe_meta": {
+    "family": "distribution",
+    "variant": "03_box_jitter_sig",
+    "title": "Domain contrasts",
+    "width_mm": 120,
+    "height_mm": 95,
+    "palette_ref": "6_colors/01_behavior_domains",
+    "default": false
+  },
+  "files": ["distribution__03_box_jitter_sig.png"]
+}

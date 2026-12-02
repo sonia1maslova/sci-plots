@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-02T04:10:28Z",
+  "r_version": "4.4.3",
+  "device": "png(cairo)",
+  "font_family": "Arial",
+  "width_mm": 155,
+  "height_mm": 132,
+  "dpi": 300,
+  "pixel_width": 1831,
+  "pixel_height": 1559,
+  "formats": ["png"],
+  "palette_ref": "MPL_PiYG",
+  "recipe_meta": {
+    "family": "heatmap",
+    "variant": "04_bubble_matrix",
+    "title": "Effect size and evidence",
+    "width_mm": 155,
+    "height_mm": 132,
+    "palette_ref": "MPL_PiYG",
+    "default": false
+  },
+  "files": ["heatmap__04_bubble_matrix.png"]
+}

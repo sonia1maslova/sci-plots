@@ -1,0 +1,322 @@
+{
+  "version": "1.0",
+  "figures": [
+    {
+      "family": "heatmap",
+      "variant": "01_block_diagonal",
+      "title": "Module correlations",
+      "width_mm": 145,
+      "height_mm": 122,
+      "palette_ref": "MPL_PiYG",
+      "default": true,
+      "image": "assets/figures/heatmap__01_block_diagonal.png",
+      "metadata": "assets/figures/heatmap__01_block_diagonal.meta.json",
+      "pixel_width": 1713,
+      "pixel_height": 1441,
+      "bytes": 61906,
+      "call": "render_recipe(\"heatmap\", \"01_block_diagonal\")"
+    },
+    {
+      "family": "heatmap",
+      "variant": "02_circular_sectors",
+      "title": "Network correspondence",
+      "width_mm": 228.6,
+      "height_mm": 228.6,
+      "palette_ref": "RColorBrewer sequential",
+      "default": false,
+      "image": "assets/figures/heatmap__02_circular_sectors.png",
+      "metadata": "assets/figures/heatmap__02_circular_sectors.meta.json",
+      "pixel_width": 2700,
+      "pixel_height": 2700,
+      "bytes": 1079026,
+      "call": "render_recipe(\"heatmap\", \"02_circular_sectors\")"
+    },
+    {
+      "family": "heatmap",
+      "variant": "03_split_triangle",
+      "title": "Correlation and significance",
+      "width_mm": 180,
+      "height_mm": 148,
+      "palette_ref": "MPL_PiYG",
+      "default": false,
+      "image": "assets/figures/heatmap__03_split_triangle.png",
+      "metadata": "assets/figures/heatmap__03_split_triangle.meta.json",
+      "pixel_width": 2126,
+      "pixel_height": 1748,
+      "bytes": 215639,
+      "call": "render_recipe(\"heatmap\", \"03_split_triangle\")"
+    },
+    {
+      "family": "heatmap",
+      "variant": "04_bubble_matrix",
+      "title": "Effect size and evidence",
+      "width_mm": 155,
+      "height_mm": 132,
+      "palette_ref": "MPL_PiYG",
+      "default": false,
+      "image": "assets/figures/heatmap__04_bubble_matrix.png",
+      "metadata": "assets/figures/heatmap__04_bubble_matrix.meta.json",
+      "pixel_width": 1831,
+      "pixel_height": 1559,
+      "bytes": 273822,
+      "call": "render_recipe(\"heatmap\", \"04_bubble_matrix\")"
+    },
+    {
+      "family": "scatter",
+      "variant": "01_correlation_classic",
+      "title": "Correlation with 95% confidence band",
+      "width_mm": 85,
+      "height_mm": 75,
+      "palette_ref": "2_colors/04_rose_cyan",
+      "default": true,
+      "image": "assets/figures/scatter__01_correlation_classic.png",
+      "metadata": "assets/figures/scatter__01_correlation_classic.meta.json",
+      "pixel_width": 1004,
+      "pixel_height": 886,
+      "bytes": 47762,
+      "call": "render_recipe(\"scatter\", \"01_correlation_classic\")"
+    },
+    {
+      "family": "scatter",
+      "variant": "02_scatter_marginal",
+      "title": "Correlation with marginal densities",
+      "width_mm": 120,
+      "height_mm": 105,
+      "palette_ref": "2_colors/04_rose_cyan",
+      "default": false,
+      "image": "assets/figures/scatter__02_scatter_marginal.png",
+      "metadata": "assets/figures/scatter__02_scatter_marginal.meta.json",
+      "pixel_width": 1417,
+      "pixel_height": 1240,
+      "bytes": 79031,
+      "call": "render_recipe(\"scatter\", \"02_scatter_marginal\")"
+    },
+    {
+      "family": "scatter",
+      "variant": "03_grouped_scatter",
+      "title": "Structural and functional connectivity",
+      "width_mm": 120,
+      "height_mm": 98,
+      "palette_ref": "2_colors/04_rose_cyan",
+      "default": false,
+      "image": "assets/figures/scatter__03_grouped_scatter.png",
+      "metadata": "assets/figures/scatter__03_grouped_scatter.meta.json",
+      "pixel_width": 1417,
+      "pixel_height": 1157,
+      "bytes": 126389,
+      "call": "render_recipe(\"scatter\", \"03_grouped_scatter\")"
+    },
+    {
+      "family": "distribution",
+      "variant": "01_raincloud_classic",
+      "title": "Behavioral score distributions",
+      "width_mm": 120,
+      "height_mm": 82,
+      "palette_ref": "6_colors/01_behavior_domains",
+      "default": true,
+      "image": "assets/figures/distribution__01_raincloud_classic.png",
+      "metadata": "assets/figures/distribution__01_raincloud_classic.meta.json",
+      "pixel_width": 1417,
+      "pixel_height": 969,
+      "bytes": 88167,
+      "call": "render_recipe(\"distribution\", \"01_raincloud_classic\")"
+    },
+    {
+      "family": "distribution",
+      "variant": "02_paired_slope",
+      "title": "Paired hemisphere scores",
+      "width_mm": 85,
+      "height_mm": 86,
+      "palette_ref": "2_colors/04_rose_cyan",
+      "default": false,
+      "image": "assets/figures/distribution__02_paired_slope.png",
+      "metadata": "assets/figures/distribution__02_paired_slope.meta.json",
+      "pixel_width": 1004,
+      "pixel_height": 1016,
+      "bytes": 163686,
+      "call": "render_recipe(\"distribution\", \"02_paired_slope\")"
+    },
+    {
+      "family": "distribution",
+      "variant": "03_box_jitter_sig",
+      "title": "Domain contrasts",
+      "width_mm": 120,
+      "height_mm": 95,
+      "palette_ref": "6_colors/01_behavior_domains",
+      "default": false,
+      "image": "assets/figures/distribution__03_box_jitter_sig.png",
+      "metadata": "assets/figures/distribution__03_box_jitter_sig.meta.json",
+      "pixel_width": 1417,
+      "pixel_height": 1122,
+      "bytes": 81440,
+      "call": "render_recipe(\"distribution\", \"03_box_jitter_sig\")"
+    },
+    {
+      "family": "forest",
+      "variant": "01_classic_forest",
+      "title": "Grouped effect estimates",
+      "width_mm": 145,
+      "height_mm": 88,
+      "palette_ref": "2_colors/04_rose_cyan",
+      "default": true,
+      "image": "assets/figures/forest__01_classic_forest.png",
+      "metadata": "assets/figures/forest__01_classic_forest.meta.json",
+      "pixel_width": 1713,
+      "pixel_height": 1039,
+      "bytes": 77550,
+      "call": "render_recipe(\"forest\", \"01_classic_forest\")"
+    },
+    {
+      "family": "forest",
+      "variant": "02_lollipop_ranked",
+      "title": "Ranked behavioral effects",
+      "width_mm": 120,
+      "height_mm": 84,
+      "palette_ref": "6_colors/01_behavior_domains",
+      "default": false,
+      "image": "assets/figures/forest__02_lollipop_ranked.png",
+      "metadata": "assets/figures/forest__02_lollipop_ranked.meta.json",
+      "pixel_width": 1417,
+      "pixel_height": 992,
+      "bytes": 51506,
+      "call": "render_recipe(\"forest\", \"02_lollipop_ranked\")"
+    },
+    {
+      "family": "circular",
+      "variant": "01_phase_rose",
+      "title": "Preferred phase and mean resultant",
+      "width_mm": 100,
+      "height_mm": 98,
+      "palette_ref": "2_colors/04_rose_cyan",
+      "default": true,
+      "image": "assets/figures/circular__01_phase_rose.png",
+      "metadata": "assets/figures/circular__01_phase_rose.meta.json",
+      "pixel_width": 1181,
+      "pixel_height": 1157,
+      "bytes": 111258,
+      "call": "render_recipe(\"circular\", \"01_phase_rose\")"
+    },
+    {
+      "family": "circular",
+      "variant": "02_polar_profile",
+      "title": "Six-domain connectivity profiles",
+      "width_mm": 120,
+      "height_mm": 100,
+      "palette_ref": "2_colors/04_rose_cyan",
+      "default": false,
+      "image": "assets/figures/circular__02_polar_profile.png",
+      "metadata": "assets/figures/circular__02_polar_profile.meta.json",
+      "pixel_width": 1417,
+      "pixel_height": 1181,
+      "bytes": 94087,
+      "call": "render_recipe(\"circular\", \"02_polar_profile\")"
+    },
+    {
+      "family": "mediation_and_layout",
+      "variant": "01_parallel_mediation",
+      "title": "Parallel mediation",
+      "width_mm": 180,
+      "height_mm": 93,
+      "palette_ref": "2_colors/04_rose_cyan",
+      "default": true,
+      "image": "assets/figures/mediation_and_layout__01_parallel_mediation.png",
+      "metadata": "assets/figures/mediation_and_layout__01_parallel_mediation.meta.json",
+      "pixel_width": 2126,
+      "pixel_height": 1098,
+      "bytes": 85610,
+      "call": "render_recipe(\"mediation_and_layout\", \"01_parallel_mediation\")"
+    },
+    {
+      "family": "mediation_and_layout",
+      "variant": "02_multipanel_showcase",
+      "title": "Four-panel neuroscience figure",
+      "width_mm": 180,
+      "height_mm": 150,
+      "palette_ref": "MPL_PiYG + rose_cyan + behavior_domains",
+      "default": false,
+      "image": "assets/figures/mediation_and_layout__02_multipanel_showcase.png",
+      "metadata": "assets/figures/mediation_and_layout__02_multipanel_showcase.meta.json",
+      "pixel_width": 2126,
+      "pixel_height": 1772,
+      "bytes": 221271,
+      "call": "render_recipe(\"mediation_and_layout\", \"02_multipanel_showcase\")"
+    }
+  ],
+  "comparisons": [
+    {
+      "family": "heatmap",
+      "image": "assets/comparisons/heatmap_tryon_compare.png",
+      "metadata": "assets/comparisons/heatmap_tryon_compare.meta.json",
+      "width_mm": 500,
+      "height_mm": 119,
+      "call": "compare_variants(\"heatmap\", ncol = 4, width_mm = 500, height_mm = 119)",
+      "pixel_width": 5906,
+      "pixel_height": 1406,
+      "bytes": 921568
+    }
+  ],
+  "palettes": [
+    {
+      "key": "2_colors/01_pink_blue",
+      "image": "assets/palettes/2_colors__01_pink_blue.png",
+      "hex": ["#E73E70", "#6B9ED7"],
+      "call": "load_palette(\"2_colors/01_pink_blue\")"
+    },
+    {
+      "key": "2_colors/02_green_purple",
+      "image": "assets/palettes/2_colors__02_green_purple.png",
+      "hex": ["#6FD66E", "#6D5FD4"],
+      "call": "load_palette(\"2_colors/02_green_purple\")"
+    },
+    {
+      "key": "2_colors/02_green_purple/variants/01_soft_15",
+      "image": "assets/palettes/2_colors__02_green_purple__variants__01_soft_15.png",
+      "hex": ["#77CE76", "#7468CB"],
+      "call": "load_palette(\"2_colors/02_green_purple/variants/01_soft_15\")"
+    },
+    {
+      "key": "2_colors/02_green_purple/variants/02_soft_30",
+      "image": "assets/palettes/2_colors__02_green_purple__variants__02_soft_30.png",
+      "hex": ["#7EC67E", "#7A71C2"],
+      "call": "load_palette(\"2_colors/02_green_purple/variants/02_soft_30\")"
+    },
+    {
+      "key": "2_colors/02_green_purple/variants/03_soft_45",
+      "image": "assets/palettes/2_colors__02_green_purple__variants__03_soft_45.png",
+      "hex": ["#86BF85", "#8179BA"],
+      "call": "load_palette(\"2_colors/02_green_purple/variants/03_soft_45\")"
+    },
+    {
+      "key": "2_colors/02_green_purple/variants/04_soft_60",
+      "image": "assets/palettes/2_colors__02_green_purple__variants__04_soft_60.png",
+      "hex": ["#8EB78D", "#8882B1"],
+      "call": "load_palette(\"2_colors/02_green_purple/variants/04_soft_60\")"
+    },
+    {
+      "key": "2_colors/03_slate_blue_sage",
+      "image": "assets/palettes/2_colors__03_slate_blue_sage.png",
+      "hex": ["#3F536F", "#A8B8A0"],
+      "call": "load_palette(\"2_colors/03_slate_blue_sage\")"
+    },
+    {
+      "key": "2_colors/04_rose_cyan",
+      "image": "assets/palettes/2_colors__04_rose_cyan.png",
+      "hex": ["#D6437E", "#45AECF"],
+      "call": "load_palette(\"2_colors/04_rose_cyan\")"
+    },
+    {
+      "key": "6_colors/01_behavior_domains",
+      "image": "assets/palettes/6_colors__01_behavior_domains.png",
+      "hex": ["#D45C76", "#4FB6BA", "#DF8E47", "#79A05B", "#977EB6", "#A99072"],
+      "call": "load_palette(\"6_colors/01_behavior_domains\")"
+    }
+  ],
+  "colormaps": [
+    {
+      "key": "MPL_PiYG",
+      "image": "assets/colormaps/MPL_PiYG.png",
+      "hex": ["#900254", "#940457", "#99065A", "#9D085E", "#A10A61", "#A60C65", "#AA0E68", "#AE106B", "#B3126F", "#B51370", "#BB1675", "#BD1777", "#C41A7C", "#C51D7E", "#C82884", "#C92B86", "#CC368B", "#CE3D8F", "#CF4191", "#D24C97", "#D4539B", "#D65A9F", "#D75EA1", "#DA69A6", "#DC70AA", "#DE77AE", "#DF79B0", "#E181B5", "#E286B8", "#E48BBC", "#E58DBE", "#E795C3", "#E89AC6", "#EA9FCA", "#EBA3CD", "#EDA8D1", "#EEADD4", "#EFB0D6", "#F1B7DA", "#F2BADC", "#F3BDDE", "#F4C1DF", "#F5C4E1", "#F6C7E3", "#F7CBE4", "#F7CCE5", "#F9D1E8", "#FAD4E9", "#FBD8EB", "#FCDBED", "#FDDEEE", "#FDE1EF", "#FCE3F0", "#FCE4F0", "#FBE6F1", "#FBE8F2", "#FAEAF2", "#FAECF3", "#F9EEF4", "#F9EFF4", "#F9F1F5", "#F8F2F5", "#F8F5F6", "#F7F7F7", "#F6F7F5", "#F5F7F2", "#F3F7EF", "#F2F6EC", "#F1F6E8", "#EFF6E5", "#EEF6E2", "#EDF6DF", "#EBF6DC", "#EAF5D9", "#E9F5D6", "#E8F5D5", "#E6F5D0", "#E2F3CA", "#DFF2C4", "#DBF0BF", "#D8EFB9", "#D4EDB3", "#D0ECAD", "#CDEAA7", "#C9E8A2", "#C6E79C", "#C2E596", "#BEE490", "#BBE28A", "#B7E085", "#B2DD7F", "#B0DC7D", "#A9D874", "#A5D56F", "#A1D26A", "#9CCF64", "#98CC5F", "#93C959", "#8FC654", "#8AC34F", "#86C049", "#81BD44", "#7DBA40", "#79B73D", "#75B43B", "#71B038", "#6DAD36", "#6BAC34", "#66A731", "#62A32E", "#5EA02C", "#5A9D29", "#569927", "#529624", "#4E9322", "#4B8F21", "#488C20", "#45881F", "#42841F", "#3F811E", "#3C7D1D", "#397A1D", "#36761C", "#34741C", "#306F1B", "#2D6B1A", "#2A681A", "#276419"],
+      "call": "load_colormap(\"MPL_PiYG\")"
+    }
+  ]
+}

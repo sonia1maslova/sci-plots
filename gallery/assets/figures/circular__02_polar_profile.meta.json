@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-02T04:10:34Z",
+  "r_version": "4.4.3",
+  "device": "png(cairo)",
+  "font_family": "Arial",
+  "width_mm": 120,
+  "height_mm": 100,
+  "dpi": 300,
+  "pixel_width": 1417,
+  "pixel_height": 1181,
+  "formats": ["png"],
+  "palette_ref": "2_colors/04_rose_cyan",
+  "recipe_meta": {
+    "family": "circular",
+    "variant": "02_polar_profile",
+    "title": "Six-domain connectivity profiles",
+    "width_mm": 120,
+    "height_mm": 100,
+    "palette_ref": "2_colors/04_rose_cyan",
+    "default": false
+  },
+  "files": ["circular__02_polar_profile.png"]
+}

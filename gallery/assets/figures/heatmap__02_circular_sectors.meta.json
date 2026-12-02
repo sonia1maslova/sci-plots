@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-02T04:10:26Z",
+  "r_version": "4.4.3",
+  "device": "png(cairo)",
+  "font_family": "Arial",
+  "width_mm": 228.6,
+  "height_mm": 228.6,
+  "dpi": 300,
+  "pixel_width": 2700,
+  "pixel_height": 2700,
+  "formats": ["png"],
+  "palette_ref": "RColorBrewer sequential",
+  "recipe_meta": {
+    "family": "heatmap",
+    "variant": "02_circular_sectors",
+    "title": "Network correspondence",
+    "width_mm": 228.6,
+    "height_mm": 228.6,
+    "palette_ref": "RColorBrewer sequential",
+    "default": false
+  },
+  "files": ["heatmap__02_circular_sectors.png"]
+}

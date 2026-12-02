@@ -1,0 +1,9 @@
+# 方案：六个行为范畴
+# 来源：neural_pleiotropy Fig. 6D，HCP 行为预测
+# R G B
+212 92 118  # Cognition 认知 #D45C76
+79 182 186  # Alertness 警觉 #4FB6BA
+223 142 71  # Motor 运动 #DF8E47
+121 160 91  # Personality 人格 #79A05B
+151 126 182  # Emotion 情绪 #977EB6
+169 144 114  # Sensory 感觉 #A99072

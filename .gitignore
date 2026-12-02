@@ -1,0 +1,7 @@
+.runtime/
+.Rhistory
+.RData
+.Rproj.user/
+*.tmp
+.DS_Store
+Thumbs.db

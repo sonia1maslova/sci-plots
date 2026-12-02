@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-02T04:10:33Z",
+  "r_version": "4.4.3",
+  "device": "png(cairo)",
+  "font_family": "Arial",
+  "width_mm": 120,
+  "height_mm": 84,
+  "dpi": 300,
+  "pixel_width": 1417,
+  "pixel_height": 992,
+  "formats": ["png"],
+  "palette_ref": "6_colors/01_behavior_domains",
+  "recipe_meta": {
+    "family": "forest",
+    "variant": "02_lollipop_ranked",
+    "title": "Ranked behavioral effects",
+    "width_mm": 120,
+    "height_mm": 84,
+    "palette_ref": "6_colors/01_behavior_domains",
+    "default": false
+  },
+  "files": ["forest__02_lollipop_ranked.png"]
+}

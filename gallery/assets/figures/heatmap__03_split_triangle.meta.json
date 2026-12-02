@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-02T04:10:27Z",
+  "r_version": "4.4.3",
+  "device": "png(cairo)",
+  "font_family": "Arial",
+  "width_mm": 180,
+  "height_mm": 148,
+  "dpi": 300,
+  "pixel_width": 2126,
+  "pixel_height": 1748,
+  "formats": ["png"],
+  "palette_ref": "MPL_PiYG",
+  "recipe_meta": {
+    "family": "heatmap",
+    "variant": "03_split_triangle",
+    "title": "Correlation and significance",
+    "width_mm": 180,
+    "height_mm": 148,
+    "palette_ref": "MPL_PiYG",
+    "default": false
+  },
+  "files": ["heatmap__03_split_triangle.png"]
+}
